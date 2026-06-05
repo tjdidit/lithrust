@@ -1,0 +1,14 @@
+/target
+cat > .gitignore << 'EOF'
+# Rust build artifacts
+target/
+
+# Boot build artifacts
+boot/*.bin
+boot/*.tmp
+boot/*.raw
+
+# Editor
+.vscode/
+.idea/
+EOF
